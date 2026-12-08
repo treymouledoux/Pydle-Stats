@@ -1,15 +1,15 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="640" height="280" viewBox="0 0 640 280" role="img" aria-labelledby="title desc">
 <title id="title">Pydle Stats</title>
-<desc id="desc">Hard: 18, Easy only: 17, Broken: 2, Unattempted: 248</desc>
+<desc id="desc">Hard: 18, Easy only: 17, Broken: 2, Unattempted: 250</desc>
 <rect width="640" height="280" rx="18" fill="#0f172a"/>
 <text x="280" y="60" font-family="sans-serif" font-size="24" fill="white">Pydle Stats</text>
-<path d="M 140 140 L 140.0000 40.0000 A 100 100 0 0 1 178.6499 47.7710 Z" fill="#3b82f6"/>
+<path d="M 140 140 L 140.0000 40.0000 A 100 100 0 0 1 178.3947 47.6645 Z" fill="#3b82f6"/>
 <circle cx="290" cy="95" r="6" fill="#3b82f6"/><text x="308" y="100" font-family="sans-serif" font-size="16" fill="white">Hard: 18</text>
-<path d="M 140 140 L 178.6499 47.7710 A 100 100 0 0 1 209.7297 68.3217 Z" fill="#22c55e"/>
+<path d="M 140 140 L 178.3947 47.6645 A 100 100 0 0 1 209.3433 67.9478 Z" fill="#22c55e"/>
 <circle cx="290" cy="125" r="6" fill="#22c55e"/><text x="308" y="130" font-family="sans-serif" font-size="16" fill="white">Easy only: 17</text>
-<path d="M 140 140 L 209.7297 68.3217 A 100 100 0 0 1 212.8214 71.4650 Z" fill="#eab308"/>
+<path d="M 140 140 L 209.3433 67.9478 A 100 100 0 0 1 212.4306 71.0521 Z" fill="#eab308"/>
 <circle cx="290" cy="155" r="6" fill="#eab308"/><text x="308" y="160" font-family="sans-serif" font-size="16" fill="white">Broken: 2</text>
-<path d="M 140 140 L 212.8214 71.4650 A 100 100 0 1 1 140.0000 40.0000 Z" fill="#ef4444"/>
-<circle cx="290" cy="185" r="6" fill="#ef4444"/><text x="308" y="190" font-family="sans-serif" font-size="16" fill="white">Unattempted: 248</text>
-<text x="280" y="240" font-family="sans-serif" font-size="16" fill="#cbd5e1">12.3% completed</text>
+<path d="M 140 140 L 212.4306 71.0521 A 100 100 0 1 1 140.0000 40.0000 Z" fill="#ef4444"/>
+<circle cx="290" cy="185" r="6" fill="#ef4444"/><text x="308" y="190" font-family="sans-serif" font-size="16" fill="white">Unattempted: 250</text>
+<text x="280" y="240" font-family="sans-serif" font-size="16" fill="#cbd5e1">12.2% completed</text>
 <text x="620" y="265" text-anchor="end" font-family="sans-serif" font-size="11" fill="#94a3b8">Made by Trey Mouledoux</text></svg>

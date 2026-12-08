@@ -3,9 +3,9 @@
 My attempts at [Pydle](https://pydle.net), one Python puzzle at a time 🐍
 
 <!-- pydle-progress:start -->
-**35 / 285 games completed** · **12.3%** · **37 attempted**
+**35 / 287 games completed** · **12.2%** · **37 attempted**
 
-**18 hard** · **17 easy only** · **2 broken** · **248 unattempted**
+**18 hard** · **17 easy only** · **2 broken** · **250 unattempted**
 
 **Average score: 126.6 characters** across completed games
 
